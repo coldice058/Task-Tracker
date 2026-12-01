@@ -1,0 +1,9 @@
+import json
+json.dump
+
+def create_task(task_list):
+  name = input("Task name: ")
+  if name in task_list:
+       print("This task is not available, try again (you can add numbers at the end)")
+       return
+  description = input("Description: ")
