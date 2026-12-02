@@ -77,8 +77,8 @@ def view_tasks():
         print(f"{view_task_prop.capitalize()}: {task_list[view_task_prop]}")
         return
     else:
-        print(f"
-    
+        print(f"{view_task_prop}:{task_list[view_task_prop].capitalize()}")
+        return
 
     
 
