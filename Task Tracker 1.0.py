@@ -56,10 +56,31 @@ def update_task():
 def view_tasks():
     if len(task_list) == 0:
         print("It's empty!")
-    for task, value in task_list.items():
-        print(f"{task.capitalize()}: {value.capitalize()}")
-    time.sleep(2); return
+    for index,task in enumerate(task_list):
+        print(f"{index + 1}: {task.capitalize()}")
+    time.sleep(2);
+    view_task_prop = input("Select task to view:")
+    try:
+        int(view_task_prop)
+    except ValueError:
+        is_not_int = True
+    if is_not_int:
+        if view_task_prop not in task_list:
+            print("Task doesn't exist")
+            return
+    else:
+        if int(view_task_prop) > len(task_list):
+            print("Out of bound")
+            return
 
+    if is_not_int:
+        print(f"{view_task_prop.capitalize()}: {task_list[view_task_prop]}")
+        return
+    else:
+        print(f"
+    
+
+    
 
 print("Remember to choose Save and Exit when exiting!")
 while True:
