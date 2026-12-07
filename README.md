@@ -4,3 +4,6 @@ Task Tracker 1.0: Finished framework, seems working fine.
 
 1.3: Updated adding and viewing. Allowing more information about the task. NOTE: Updating function is outdated.
 - Id for task, allowing tasks with the same name
+
+1.7:
+- Better optimization, readability, and improved commands.
