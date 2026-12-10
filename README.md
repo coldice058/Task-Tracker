@@ -7,3 +7,6 @@ Task Tracker 1.0: Finished framework, seems working fine.
 
 1.7:
 - Better optimization, readability, and improved commands.
+
+2.0:
+- Date of creation and change for tasks, viewing tasks base on the progress of the tasks.
